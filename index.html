@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Web Scraping & Automation</title>
+
+  <!-- Google font (fallback to system if blocked) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a class="logo" href="#">YourName</a>
+      <button id="nav-toggle" aria-label="Open menu">☰</button>
+      <nav id="nav-menu" class="nav-menu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link btn-outline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <p class="eyebrow">Hello — I’m</p>
+          <h1 class="hero-title">Your Name<span class="accent">.</span></h1>
+          <p class="hero-sub">Web scraping & automation specialist — building reliable data pipelines, scrapers, and automation tools.</p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="https://www.fiverr.com/yourusername" target="_blank" rel="noreferrer" class="btn ghost">Hire me</a>
+          </div>
+
+          <div class="meta">
+            <span class="meta-item">⭐ Trusted on Fiverr</span>
+            <span class="meta-item">🕒 Fast delivery</span>
+            <span class="meta-item">🔒 Data-safe practices</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <!-- stylized card / placeholder for screenshot or image -->
+          <div class="device-card" aria-hidden="true">
+            <svg class="device-spark" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00c6ff" /><stop offset="1" stop-color="#5ee7df" /></linearGradient></defs>
+              <rect x="0" y="0" width="100" height="100" fill="url(#g)" opacity="0.12" />
+            </svg>
+            <div class="device-body">
+              <div class="device-topbar"></div>
+              <div class="device-screen">
+                <div class="typing" id="typing">Python • Selenium • BeautifulSoup • Pandas</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="split">
+          <div>
+            <h2>About me</h2>
+            <p>I build robust scraping systems, automations, and small web tools. I focus on reliability, throttling/rotating proxies, structured outputs (CSV/Excel/JSON), and clear documentation for clients.</p>
+            <ul class="bullets">
+              <li>Custom scrapers for marketplaces & bookings</li>
+              <li>Scheduled scraping + delivery to Google Sheets/CSV</li>
+              <li>Data cleaning, deduplication, and enrichment</li>
+            </ul>
+          </div>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">120+</span><span class="stat-label">Projects</span></div>
+            <div class="stat"><span class="stat-num">98%</span><span class="stat-label">On-time</span></div>
+            <div class="stat"><span class="stat-num">4.9</span><span class="stat-label">Avg. rating</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section dark-section">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="card reveal">
+            <div class="card-head">Golf Tee Time Scraper</div>
+            <p>Weekly job that scrapes multiple booking sites and produces CSV schedule + price comparison dashboard.</p>
+            <div class="card-foot">
+              <a href="#" class="link">Case study</a>
+              <a href="#" class="chip">Python</a>
+              <a href="#" class="chip">Selenium</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-head">Medicine Store Manager</div>
+            <p>Desktop GUI for inventory, categories and 100 predefined painkillers (Pakistan market). Exportable reports and reorder alerts.</p>
+            <div class="card-foot">
+              <a href="#" class="link">Download</a>
+              <a class="chip">Tkinter</a>
+              <a class="chip">SQLite</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-head">Wine Data Analyzer</div>
+            <p>Scrape product pages, enrich with Vivino ratings, filter and export recommendations under price & rating thresholds.</p>
+            <div class="card-foot">
+              <a href="#" class="link">Repo</a>
+              <a class="chip">Pandas</a>
+              <a class="chip">Requests</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills & Tools</h2>
+        <div class="skills">
+          <span class="skill">Python</span>
+          <span class="skill">Selenium</span>
+          <span class="skill">BeautifulSoup</span>
+          <span class="skill">Requests</span>
+          <span class="skill">Pandas</span>
+          <span class="skill">SQLite</span>
+          <span class="skill">APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section dark-section">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <h3>Custom Scrapers</h3>
+            <p>Tailored bots for e-commerce, travel, marketplaces. Scheduled runs and delivery.</p>
+          </div>
+          <div class="service-card reveal">
+            <h3>Automation</h3>
+            <p>Form-filling, data-pipelines, notification triggers and integrations.</p>
+          </div>
+          <div class="service-card reveal">
+            <h3>Data Processing</h3>
+            <p>Cleaning, deduplication, export to Excel/CSV/Sheets and summarized reports.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <p>If you'd like a quote or want to discuss a project, email me or message on Fiverr.</p>
+            <p><strong>Email:</strong> <a href="mailto:your@email.com">your@email.com</a></p>
+            <p><strong>Fiverr:</strong> <a href="https://www.fiverr.com/yourusername" target="_blank" rel="noreferrer">fiverr.com/yourusername</a></p>
+          </div>
+
+          <form class="contact-form" onsubmit="handleContact(event)">
+            <label><input name="name" type="text" placeholder="Your name" required></label>
+            <label><input name="email" type="email" placeholder="Your email" required></label>
+            <label><textarea name="message" placeholder="Message (brief)" rows="5" required></textarea></label>
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send</button>
+              <button type="button" class="btn ghost" onclick="window.open('https://www.fiverr.com/yourusername','_blank')">Message on Fiverr</button>
+            </div>
+            <p class="form-note">This form uses your mail client (mailto). If you'd like a server or Netlify form, I can add it.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="foot-grid">
+          <div>© <span id="year"></span> Your Name</div>
+          <div class="social">
+            <a href="#" aria-label="github">GitHub</a>
+            <a href="#" aria-label="linkedin">LinkedIn</a>
+            <a href="#" aria-label="twitter">X</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
